@@ -1,6 +1,6 @@
 <!-- SINOSHOP GALAXY NAV:BEGIN -->
 
-> 🌐 [Project Homepage](https://sinoshop-open.github.io/webpage/) ｜ 🚀 [SINOSFT Main Repository](https://gitee.com/sinoshop/SINOSFT) ｜ 🌊 [SINOTIDE Algorithm Repository](https://gitee.com/sinoshop/SinoTide) ｜ ⚓ [SINOPORT Floating Port](https://gitee.com/sinoshop/SinoPORT) ｜ 🧪 [Simulation & Verification Repository](https://gitee.com/sinoshop/Sinoport-public)
+> 🌐&nbsp;[Project Homepage](https://sinoshop-open.github.io/webpage/) ｜ 🚀&nbsp;[SINOSFT Main Repository](https://gitee.com/sinoshop/SINOSFT) ｜ 🌊&nbsp;[SINOTIDE Algorithm Repository](https://gitee.com/sinoshop/SinoTide) ｜ ⚓&nbsp;[SINOPORT Floating Port](https://gitee.com/sinoshop/SinoPORT) ｜ 🧪&nbsp;[Simulation & Verification Repository](https://gitee.com/sinoshop/Sinoport-public)
 
 > ⚓ **This repository is the floating-port scenario of the [SINOSFT main repository](https://gitee.com/sinoshop/SINOSFT); the main repository lives there.**
 
