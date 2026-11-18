@@ -6,6 +6,9 @@
 
 <!-- SINOSHOP GALAXY NAV:END -->
 
+> 📢 [SINOSHOP 开源共创宣传页](https://sinoshop-ocean-homeland.app.workbuddy.host/?sharecode=EZGT4RHULR) ｜ [English](https://sinoshop-ocean-homeland.app.workbuddy.host/en/?sharecode=EZGT4RHULR) —— 看得见的规格全部公开，看不见的组合共同验证。
+
+
 <!-- SINOSHOP LANG SWITCH:BEGIN -->
 
 > 🌏 **Language** ｜ 简体中文 ｜ [English Version →](./README.en.md)

@@ -6,6 +6,9 @@
 
 <!-- SINOSHOP GALAXY NAV:END -->
 
+> 📢 [SINOSHOP Open Co-Creation Page](https://sinoshop-ocean-homeland.app.workbuddy.host/en/?sharecode=EZGT4RHULR) ｜ [中文版](https://sinoshop-ocean-homeland.app.workbuddy.host/?sharecode=EZGT4RHULR) — visible specifications fully open, invisible architecture verified together.
+
+
 <!-- SINOSHOP LANG SWITCH:BEGIN -->
 
 > 🌏 **Language** ｜ [简体中文](./README.md) ｜ English (this page)
