@@ -1,3 +1,45 @@
+# SinoPORT - Modular Floating Port, Eco-Community
+
+> A typhoon-resistant floating port that can move as a whole, doubling as an ocean eco-community.
+
+## Overview
+
+Fixed ports have structural defects that scale cannot compensate for: pile-founded positions cannot change, hard breakwaters reflect waves instead of absorbing them, and seabed contact damages benthic ecology. SinoPORT answers with pile-free flotation, a wave-sculpting structure, and an integrated ecological channel built into the load-bearing system.
+
+## Core Capabilities
+
+- Modular pile-free floater - the whole port can be relocated seaward
+- Wave-sculpting pyramid - attenuates incoming waves rather than reflecting them
+- Integrated multi-stage living-water ecological channel - load-bearing walls with reserved openings serve as the channel
+- Seven-layer bio-inspired composite structure with suspended mangroves
+- Wave-energy capture and constant-head tidal power as auxiliary energy
+- Every figure is script-determined; no PASS is hand-written
+
+## Quick Links
+
+- Main repository: [https://gitee.com/sinoshop/SinoPORT](https://gitee.com/sinoshop/SinoPORT)
+- Organisation: [https://gitee.com/sinoshop](https://gitee.com/sinoshop)
+- Reproduction: `git clone https://gitee.com/sinoshop/SinoPORT.git`
+- FreeCAD: [https://www.freecad.org/downloads.php](https://www.freecad.org/downloads.php)
+- Contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Dependencies and licensing: [DEPENDENCIES.md](DEPENDENCIES.md)
+- Coding standard: [docs/standards/](docs/standards/)
+- Verification reports: [docs/reports/](docs/reports/)
+- Project papers: [docs/papers/](docs/papers/)
+- Issue and PR records: [docs/issues/](docs/issues/)
+- Requirements: [requirements.txt](requirements.txt)
+- Contact: standards@sinoshop.org
+
+## Honest Boundaries
+
+Wave hydrodynamics are an analytic estimate, not CFD; towing dynamics are a kinematic demo; annual energy output is a white-paper reference; material formulations are confidential. These limits are registered rather than glossed over.
+
+---
+
+[ 中文版 / Chinese ](README_CN.md) | [ English ](README.md)
+
+---
+
 <div align="center">
 
 ![晚霞中的海上花园 · 碧海蓝天](media/seascape/shop_coast_dusk.jpg)
