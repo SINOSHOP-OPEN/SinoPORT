@@ -1,4 +1,39 @@
-J)è<äSè¥u©İJ«y©Îqæ§‰•©İ˜¥yúŞyùhjØ§‚«n‹«9»®÷jÛ«zÃ«uêÀ–('Â+a9ÇšÄaÊØfr·šµì"¶$ŠY_¢»ay·§yø­¡ö¥•·¢½êï‰ì…ç(­ç!jY^¨}§å¡«b
-h®Ø¬‹p…ëaz¸­q©ß–†­nëp…ëaz¸­‘ç©±«¬i¹^ÂŠä²êßiÇ¢·š–Çš²Ö­zÂ'²×šv‡éŠyâazËk¹Ën­ëh¶¬y¦Şw­†˜¥zÄ¢ƒÎE;Z‘ë-…çå¢Ö­Š‰éjØ^êàÊÇ¥~ËŸ~'"zw2~W±‰¹^–†mæ«ŠxÚ)z{Ş®'âq«b¢wè®f¬zWÜ¢{"²×§¶Z(¤*+x&©i¸¥ŠØ°IŞ®¬zWì¹÷âr'§s,½æ§w§v)éºØ¬r‰ïz»^v)í¡é^rÚâr+r~Ší…èZ­º.®+lzWÅ•ìbnW¥¡§[yªâa{
-+’Ë«}§²Ö²±ëŞéİz·î–YhiÚ®zè§©İ²Úè"Ö§w¯zÃ©z{Ş®'âq«b¢{"šéZ¶*'u«Z±ëljwoz¸Ÿ‰Æ­Š‰ìr¸©¶Æ«z››–+!yÛhëaz¶§Ê‰Şq©ëzšèvç¶«zË¥·­†‰Şr‰¦jwO¹¹brÇ(¥ê'—)šrº¢¹©¹¹bqø º·¬²0q«™çbi©İ­êk¡Ûœ‰¹^½êâ~'¶*'u«ZrŠŞjX(®+ašÆ§vËk¹Ën­©]zÈ ËZÊéé¹¹b²BèœIí®'¬Mç!'–ÈhÁÆ¬yø¥šÈhÁÆ¬{ôˆ4ãÎE4Şr¡£±ítòÉ©âÈhÁÆ¬{ôˆ4ãÎE4Şr¡£±ítòÉ©àÆ¢·©¢È­¢¼¡¶Úlÿø"µçœ¢oìŠz,†ŠJ)è<äS†Ûi³ÿàŠ×r‰¿²)è²)ı(§ ó‘Lh­ææŠºè®m¦Ïÿ‚+a¹·(›ôˆ4ä‡8óßÒŠz9á¶Úlÿø"¶›r‰¿HƒNHs8ñı(§ ó‘M(§¡!S+^zm¦Ïÿ‚+^yÊ&şÈ§¢Èh§û"‹´h­æá¶Úlÿø"¶›r‰¿HƒNHs8ñşÈ§¢ÇíHƒNHs+^zm¦Ïÿ‚+^yÊ&şÈ§¢Èh§û"‹!¢š,+G¹¸m¶›?ş­†æÜ¢oÒ Ó’ãÎ<CHƒNHsEêk¡Ûœ¶*'‚+\–‰Ş†Ûi³ÿàŠ×r‰¿²)è²)ı(§ ó‘N­
-‰í®&î¶)àãSD€TLƒF™Ğ54HDÈ4i>æå‰Ë^râq©p†+^¥ª^®ÈhÁÆ¬{ôˆ4ãÎE:]~ÈhÁÆ¬{ôˆ4ãÎE:]|úŞ±êïyÔ­jÛ¬§`zÈm¶›?ş) ²•Û"£öÚv¿.'Ç€¥§!{m6y¯<rËr•
+# SinoPORT - Build and Share an Ocean Homeland
+
+> A pile-free floating harbour. Observe Nature's Order, Align with Ocean's Rhythm; create with skill for the benefit of all beings.
+
+## Overview
+
+The core challenge of a floating port is not whether it can float, but whether it keeps a usable work surface in real sea states. Instead of pinning the structure to the seabed with piles, SinoPORT takes the flotation path: energy self-sufficiency, flexible load-bearing and open verification form a self-consistent loop.
+
+## Core Capabilities
+
+- Energy self-sufficiency: wave and wind input is converted into electricity for the harbour itself
+- Flexible load-bearing: the work surface stays even under full-load queuing and strong wind and waves
+- Open verification: simulation datasets and verification scripts are published together; anyone can reproduce the result with one command
+- Public scope only: macro form, public figures, showcase media and reproducible verification data; core algorithms and structural design stay unpublished
+
+## Quick Entries
+
+- Technical showcase film: [showcase/SINOPORT_Tech_Showcase_108s.mp4](showcase/SINOPORT_Tech_Showcase_108s.mp4)
+- Main repository: [https://gitee.com/sinoshop/SinoPORT](https://gitee.com/sinoshop/SinoPORT)
+- GitHub mirror: [https://github.com/SINOSHOP-OPEN/SinoPORT](https://github.com/SINOSHOP-OPEN/SinoPORT)
+- SinoSFT: [Gitee](https://gitee.com/sinoshop/sinosft) | [GitHub](https://github.com/SINOSHOP-OPEN/sinosft)
+- SINOSHOP: [Gitee](https://gitee.com/sinoshop/sinoshop-os) | [GitHub](https://github.com/SINOSHOP-OPEN/SINOSHOP)
+- Reproduction: `git clone https://gitee.com/sinoshop/SinoPORT.git`
+- Contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Public technical whitepaper: [showcase/SINOPORT_æŠ€æœ¯ç™½çš®ä¹¦_å…¬å¼€ç‰ˆ.pdf](showcase/SINOPORT_æŠ€æœ¯ç™½çš®ä¹¦_å…¬å¼€ç‰ˆ.pdf)
+
+## Preserved Status Badges
+
+- https://img.shields.io/badge/License-Apache--2.0-2ea88c?style=flat-square
+- https://img.shields.io/badge/%E5%8F%AF%E5%A4%8D%E7%8E%B0%E9%AA%8C%E8%AF%81-9%20%2F%209%20PASS-2ea88c?style=flat-square&logo=github&logoColor=white
+- https://img.shields.io/badge/å¯å¤ç°éªŒè¯-9%20%2F%209%20PASS-2ea88c?style=flat-square&logo=python&logoColor=white
+
+## Who Drives It
+
+SINOSHOP design and engineering team. Open collaboration: anyone may file an issue, reproduce verification or propose improvements.
+
+---
+
+[ ä¸­æ–‡ç‰ˆ / Chinese ](README_CN.md) | [ English ](README.md)
