@@ -1,89 +1,4 @@
-<!-- SINOSHOP GALAXY NAV:BEGIN -->
-
-> ğŸŒ [é¡¹ç›®å®˜ç½‘](https://sinoshop-open.github.io/webpage/) ï½œ ğŸš€ [SINOSFT ä¸»ä»“](https://gitee.com/sinoshop/SINOSFT) ï½œ ğŸŒŠ [SINOTIDE ç®—æ³•ä»“](https://gitee.com/sinoshop/SinoTide) ï½œ âš“ [SINOPORT æ‚¬æµ®æ¸¯](https://gitee.com/sinoshop/SinoPORT) ï½œ ğŸ§ª [ä»£ç ä»¿çœŸéªŒè¯ä»“](https://gitee.com/sinoshop/Sinoport-public)
-
-> âš“ **æœ¬ä»“åº“ä¸º [SINOSFT ä¸»ä»“](https://gitee.com/sinoshop/SINOSFT) çš„æ‚¬æµ®æ¸¯åœºæ™¯ï¼Œä¸»ä»“è¯·è§ [SINOSFT](https://gitee.com/sinoshop/SINOSFT)ã€‚**
-
-<!-- SINOSHOP GALAXY NAV:END -->
-
-> ğŸ“¢ [SINOSHOP å¼€æºå…±åˆ›å®£ä¼ é¡µ](https://sinoshop-ocean-homeland.app.workbuddy.host/?sharecode=EZGT4RHULR) ï½œ [English](https://sinoshop-ocean-homeland.app.workbuddy.host/en/?sharecode=EZGT4RHULR) â€”â€” çœ‹å¾—è§çš„è§„æ ¼å…¨éƒ¨å…¬å¼€ï¼Œçœ‹ä¸è§çš„ç»„åˆå…±åŒéªŒè¯ã€‚
-
-
-<!-- SINOSHOP LANG SWITCH:BEGIN -->
-
-> ğŸŒ **Language** ï½œ ç®€ä½“ä¸­æ–‡ ï½œ [English Version â†’](./README.en.md)
-
-<!-- SINOSHOP LANG SWITCH:END -->
-
-<div align="center">
-
-<!-- CREED:START -->
-<!-- â—† 20261029 æ ¸å¿ƒçº²é¢†ç½®é¡¶ -->
-
-## ğŸŒŠ SINOSHOP Â· æµ·æ´‹æ–‡æ˜æ ¸å¿ƒçº²é¢†
-
-**CORE PRINCIPLE OF OCEAN CIVILISATION**
-
----
-
-**ã€æ ¸å¿ƒçº²é¢† Core Principleã€‘**
-
-### è§‚å¤©ä¹‹é“ï¼Œæ‰§å¤©ä¹‹è¡Œï¼Œä¸‰ç›—æ—¢å®œï¼Œä¸‰æ‰æ—¢å®‰ã€‚
-
-*Observe Nature's Order, Align with Ocean's Rhythm. When the Three Harmonies Are Balanced, the Three Realms Rest Secure.*
-
-**ã€å·¥ç¨‹å“²å­¦ Industrial Philosophyã€‘**
-
-### æµ·ç”Ÿç”µã€ç”µå…»èˆ¹ã€èˆ¹æ­æ¡¥ã€æ¡¥é€ åŸã€åŸæƒ æ°‘ã€‚èˆªå¤©æµ·ï¼Œä¼—ç”Ÿå®‰ã€‚
-
-*Ocean Generates Power, Power Sustains Ships, Ships erect Bridges, Bridges Build Cities, Cities bless the People, Space-Ocean Synergy, All dwell in security.*
-
-**ã€ç²¾ç¥ä¿¡å¿µ Spiritual Beliefã€‘**
-
-### è´å¿ æ˜­æ—¥æœˆï¼Œæƒ æ°‘æ’­æ˜¥ç§‹ã€‚
-
-*Steadfast Loyalty glowing like the sun and moon; Benevolence nourishing the tide of time.*
-
-<!-- CREED:END -->
-
-# SinoPORT
-
-![æ—­æ—¥ç ´æ™“ Â· æµ·å¤©ä¸€è‰²](media/seascape/hero_sunrise.jpg)
-
-**ğŸ¬ 108 ç§’æŠ€æœ¯å±•ç¤ºç‰‡ Â· åŠ¨æ€é¢„è§ˆ**ï¼ˆGIF è‡ªåŠ¨å¾ªç¯ Â· åŠåœ†å¼§ç ´æ³¢å ¤ 25Ã— æ³¢é«˜å¯¹æ¯”é•œå¤´ï¼‰
-
-![æ‚¬æµ®æ¸¯åŠåœ†å¼§ç ´æ³¢å ¤ Â· 25Ã— æ³¢é«˜å¯¹æ¯”](showcase/SINOPORT_Tech_Showcase_5s_preview.gif)
-
-**ğŸ¬ æƒ³çœ‹å®Œæ•´ç‰ˆ 108 ç§’å¤§ç‰‡ï¼Ÿ** â€”â€” [â–¶ ç‚¹å‡»æ­¤å¤„è·å–é«˜æ¸…è§†é¢‘ï¼ˆGitee ä»“å†…æ–‡ä»¶ï¼‰](showcase/SINOPORT_Tech_Showcase_108s.mp4)
-
-<br>
-
-**[æŸ¥çœ‹æ³¢æµªè¡°å‡éªŒè¯ä»£ç  (verify_01)](https://gitee.com/sinoshop/Sinoport-public/blob/master/verify/public_verify_01_wave_attenuation_381m.py)**ã€€Â·ã€€
-**[æŸ¥çœ‹è½½è·æŠµæ¶ˆéªŒè¯ä»£ç  (verify_02)](https://gitee.com/sinoshop/Sinoport-public/blob/master/verify/public_verify_02_lcs_load_cancellation.py)**ã€€Â·ã€€
-**[æŸ¥çœ‹æ•°æ®è‡ªæ´½æ€§æ£€éªŒ (verify_public_dataset)](https://gitee.com/sinoshop/Sinoport-public/blob/master/verify/verify_public_dataset.py)**
-
-**[å…¨é‡ 15 æ¡éªŒè¯ä¸»çº¿ Â· ä»£ç ä»“ verify/ ç›®å½•ï¼ˆç‚¹å¼€å³çœ‹ï¼‰](https://gitee.com/sinoshop/Sinoport-public/tree/master/verify)**
-
-<sub>ä»¥ä¸Šé“¾æ¥ä»…æŒ‡å‘ Gitee ä»£ç æ¸²æŸ“é¡µï¼Œæ— éœ€ä¸‹è½½å³å¯æµè§ˆï¼Œå½»åº•å‘Šåˆ« 404ã€‚</sub>
-
-</div>
-
----
-
-## B Â· éªŒè¯é¡µ Â· Verification
-
-**ä»£ç ä»“é•œåƒ Â· [Sinoport-public](https://gitee.com/sinoshop/Sinoport-public)** â€”â€” åŒä¸€å¥—éªŒè¯å±‚çš„ç‹¬ç«‹å…¬å¼€ä»£ç ä»“ï¼Œä¸¤æ‰‡é—¨éƒ½èƒ½è¿›ã€‚
-
-> ğŸ§ª **æ‰€æœ‰åº•å±‚ç‰©ç†é€»è¾‘ä¸éªŒè¯è„šæœ¬ï¼Œè¯·åœ¨ [ä»£ç ä»¿çœŸéªŒè¯ä»“ Sinoport-public](https://gitee.com/sinoshop/Sinoport-public) ä¸­ä¸€é”®å¤ç°ã€‚**
-
-- [ğŸ‘‰ ç‚¹å‡»æŸ¥çœ‹ 15 æ¡éªŒè¯ä¸»çº¿ä»£ç ï¼ˆåœ¨çº¿é¢„è§ˆï¼‰](https://gitee.com/sinoshop/Sinoport-public/blob/master/verify/run_all_public_verifications.py)
-- [ğŸ‘‰ ç‚¹å‡»æŸ¥çœ‹ 361 é¡¹æ–­è¨€æ ¸éªŒç»“æœ JSON](https://gitee.com/sinoshop/Sinoport-public/blob/master/verify/verify_01_summary.json)
-- [ğŸ‘‰ 15 æ¡ä¸»çº¿é€æ¡ç›´é“¾æ¸…å•ï¼ˆä»£ç ä»“ READMEï¼‰](https://gitee.com/sinoshop/Sinoport-public#readme)
-
-> **äººå¯ä»¥å†™æ–‡æ¡ˆï¼Œä½†ä¸èƒ½å†™ PASSã€‚** åˆ¤æ®å…¨åœ¨è„šæœ¬é‡Œ â€”â€” ä»»ä¸€æ¡æ–­è¨€ä¸æˆç«‹ï¼Œè„šæœ¬å³ä»¥éé›¶é€€å‡ºç ä¸­æ­¢ã€‚
-
-<sub>ä»¥ä¸Šé“¾æ¥å‡ä¸º Gitee ä»£ç æ¸²æŸ“é¡µï¼Œç‚¹å¼€å³è§å¸¦è¯­æ³•é«˜äº®çš„æºç ï¼Œæ— éœ€ä¸‹è½½ã€æ— éœ€è§£å‹ã€‚</sub>
-
----
-
-<sub>2026 åŒ—äº¬å¼€æºåˆ›æ–°èµ› Â· å¼€æºæ™ºèƒ½ç¡¬ä»¶è§£å†³æ–¹æ¡ˆèµ›é“</sub>
+J)è<äSè¥u©İJ«y©Îqæ§‰•©İ˜¥yúŞyùhjØ§‚«n‹«9»®÷jÛ«zÃ«uêÀ–('Â+a9ÇšÄaÊØfr·šµì"¶$ŠY_¢»ay·§yø­¡ö¥•·¢½êï‰ì…ç(­ç!jY^¨}§å¡«b
+h®Ø¬‹p…ëaz¸­q©ß–†­nëp…ëaz¸­‘ç©±«¬i¹^ÂŠä²êßiÇ¢·š–Çš²Ö­zÂ'²×šv‡éŠyâazËk¹Ën­ëh¶¬y¦Şw­†˜¥zÄ¢ƒÎE;Z‘ë-…çå¢Ö­Š‰éjØ^êàÊÇ¥~ËŸ~'"zw2~W±‰¹^–†mæ«ŠxÚ)z{Ş®'âq«b¢wè®f¬zWÜ¢{"²×§¶Z(¤*+x&©i¸¥ŠØ°IŞ®¬zWì¹÷âr'§s,½æ§w§v)éºØ¬r‰ïz»^v)í¡é^rÚâr+r~Ší…èZ­º.®+lzWÅ•ìbnW¥¡§[yªâa{
++’Ë«}§²Ö²±ëŞéİz·î–YhiÚ®zè§©İ²Úè"Ö§w¯zÃ©z{Ş®'âq«b¢{"šéZ¶*'u«Z±ëljwoz¸Ÿ‰Æ­Š‰ìr¸©¶Æ«z››–+!yÛhëaz¶§Ê‰Şq©ëzšèvç¶«zË¥·­†‰Şr‰¦jwO¹¹brÇ(¥ê'—)šrº¢¹©¹¹bqø º·¬²0q«™çbi©İ­êk¡Ûœ‰¹^½êâ~'¶*'u«ZrŠŞjX(®+ašÆ§vËk¹Ën­©]zÈ ËZÊéé¹¹b²BèœIí®'¬Mç!'–ÈhÁÆ¬yø¥šÈhÁÆ¬{ôˆ4ãÎE4Şr¡£±ítòÉ©âÈhÁÆ¬{ôˆ4ãÎE4Şr¡£±ítòÉ©àÆ¢·©¢È­¢¼¡¶Úlÿø"µçœ¢oìŠz,†ŠJ)è<äS†Ûi³ÿàŠ×r‰¿²)è²)ı(§ ó‘Lh­ææŠºè®m¦Ïÿ‚+a¹·(›ôˆ4ä‡8óßÒŠz9á¶Úlÿø"¶›r‰¿HƒNHs8ñı(§ ó‘M(§¡!S+^zm¦Ïÿ‚+^yÊ&şÈ§¢Èh§û"‹´h­æá¶Úlÿø"¶›r‰¿HƒNHs8ñşÈ§¢ÇíHƒNHs+^zm¦Ïÿ‚+^yÊ&şÈ§¢Èh§û"‹!¢š,+G¹¸m¶›?ş­†æÜ¢oÒ Ó’ãÎ<CHƒNHsEêk¡Ûœ¶*'‚+\–‰Ş†Ûi³ÿàŠ×r‰¿²)è²)ı(§ ó‘N­
+‰í®&î¶)àãSD€TLƒF™Ğ54HDÈ4i>æå‰Ë^râq©p†+^¥ª^®ÈhÁÆ¬{ôˆ4ãÎE:]~ÈhÁÆ¬{ôˆ4ãÎE:]|úŞ±êïyÔ­jÛ¬§`zÈm¶›?ş) ²•Û"£öÚv¿.'Ç€¥§!{m6y¯<rËr•
