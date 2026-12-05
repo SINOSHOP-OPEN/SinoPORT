@@ -1,3 +1,5 @@
+
+
 <!-- SINOSHOP GALAXY NAV:BEGIN -->
 
 > 🌐&nbsp;[Project Homepage](https://sinoshop-open.github.io/webpage/) ｜ 🚀&nbsp;[SINOSFT Main Repository](https://gitee.com/sinoshop/SINOSFT) ｜ 🌊&nbsp;[SINOTIDE Algorithm Repository](https://gitee.com/sinoshop/SinoTide) ｜ ⚓&nbsp;[SINOPORT Floating Port](https://gitee.com/sinoshop/SinoPORT) ｜ 🧪&nbsp;[Simulation & Verification Repository](https://gitee.com/sinoshop/Sinoport-public)
@@ -101,3 +103,27 @@ Piled foundations are a real engineering achievement, and on many coasts they re
 ---
 
 <sub>2026 Beijing Open-Source Innovation Competition · Open-Source Intelligent Hardware Solutions Track</sub>
+
+<!-- REPO_LOGO:BEGIN -->
+<div align="center">
+  <img src="assets/logo/sinoshop-medallion.png" alt="SINOSHOP" width="120" />
+  <br /><b>SINOSHOP Ocean Homeland · Open Ecosystem</b>
+</div>
+
+<!-- REPO_LOGO:END -->
+
+<!-- REPO_MOTIFS:BEGIN -->
+<div align="center">
+<b>Traditional Chinese motifs · original author watermark preserved</b><br />
+<img src="assets/motifs/motif_001.png" alt="Flame" width="72" title="Flame" />
+<img src="assets/motifs/motif_002.png" alt="Ice Crystal" width="72" title="Ice Crystal" />
+<img src="assets/motifs/motif_003.png" alt="Yingluo" width="72" title="Yingluo" />
+<img src="assets/motifs/motif_004.png" alt="Lotus Crown" width="72" title="Lotus Crown" />
+<img src="assets/motifs/motif_005.png" alt="Water Wave" width="72" title="Water Wave" />
+<img src="assets/motifs/motif_006.png" alt="Scroll Crown" width="72" title="Scroll Crown" />
+<img src="assets/motifs/motif_007.png" alt="Peony" width="72" title="Peony" />
+<img src="assets/motifs/motif_008.png" alt="Caisson" width="72" title="Caisson" />
+<img src="assets/motifs/motif_009.png" alt="Cloud" width="72" title="Cloud" />
+</div>
+
+<!-- REPO_MOTIFS:END -->
